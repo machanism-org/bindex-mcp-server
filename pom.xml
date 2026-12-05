@@ -17,10 +17,9 @@
 	<!-- @guidance: Summarize the `src/site/markdown/index.md` introduction
 	section and put this conten to the `description` tag.  -->
 	<description>
-		A standalone Java 17 MCP server that combines Bindex Core's metadata
-		retrieval, registration, and semantic library recommendation capabilities
-		with the Machai MCP Server runtime, exposing tools to compatible clients
-		over STDIO or HTTP.
+		A standalone Java 17 MCP server that exposes Bindex Core metadata retrieval,
+		JSON registration, and semantic library recommendations through the Machai
+		MCP Server runtime over STDIO or HTTP.
 	</description>
 
 	<profiles>
